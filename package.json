@@ -1,0 +1,12 @@
+{
+  "name": "rubyhome-optimizer",
+  "version": "1.0.0",
+  "description": "Scripts for optimizing RubyHome images",
+  "scripts": {
+    "convert-images": "node scripts/convert-to-webp.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.0"
+  }
+}
+
